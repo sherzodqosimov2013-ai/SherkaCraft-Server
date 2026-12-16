@@ -3,7 +3,7 @@ const crypto = require("crypto");
 const WebSocket = require("ws");
 const fs = require("fs");
 
-const PORT = 3000;
+const PORT = Number(process.env.PORT || 3000);
 const SAVE = "./world.json";
 const players = new Map();
 
